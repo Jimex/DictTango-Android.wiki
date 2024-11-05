@@ -1,7 +1,8 @@
 ## Steps to Use Local Large Language Model Files
 1) Download the local large language model file and save it to your device.
 2) In DictTango, add the AI service and select "Local Llama" as the service provider.
-3) Add an AI prompt or directly click "AI Chat" on the home page.
+3) Select the local LLAMA model file
+4) Add an AI prompt or directly click "AI Chat" on the home page.
 
 ## Large Language Model Download Methods
 1. You can use models from Ollama directly: [https://ollama.com/library](https://ollama.com/library)
