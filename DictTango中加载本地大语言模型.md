@@ -4,6 +4,8 @@
 3) 选择下载好的大语言模型文件
 4) 添加AI Prompt或者直接在首页点击"AI会话" 
 
+**目前最稳定的模型是LLAMA3.2B, 其它模型可能会存在重复输出的情况**
+
 ## 大语言模型下载方法
 1. 可以直接使用Ollma中的模型 https://ollama.com/library
 2. TinyLlama 1.1B (f16, 2.2 GiB): https://huggingface.co/ggml-org/models/resolve/main/tinyllama-1.1b/ggml-model-f16.gguf?download=true
