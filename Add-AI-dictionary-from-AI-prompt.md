@@ -6,10 +6,10 @@
 # Add an AI Prompt
 1. On the home screen, tap **"AI Prompt."**  
 2. Tap the **"Add"** icon in the top-right corner to create a new AI prompt.  
-3. Check **"Store the output in cache"** if you want to cache the AI prompt output.
 3. Choose the associated AI service.  
-5. Navigate to the **"Prompt Text"** tab and enter the desired prompt. Ensure to include **"{INPUT_CONTENT}"**, which DictTango will replace with the actual keyword.  
-6. Switch to the **"Test"** tab to test and validate the prompt. 
+4. Navigate to the **"Prompt Text"** tab and enter the desired prompt. Ensure to include **"{INPUT_CONTENT}"**, which DictTango will replace with the actual keyword.  
+5. Switch to the **"Test"** tab to test and validate the prompt. 
+6. Check **"Store the output in cache"** if you want to cache the AI prompt output.
  
 **AI Prompt**
 
