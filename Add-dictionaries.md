@@ -6,6 +6,16 @@
 3. Use the file browser to select the dictionary file you want to add, and then click the **Add Local Dictionary File** button at the bottom to complete the process.  
 
 ---
+## Copy Files from SD Card (Applicable Only to the Google Play Version)
+
+1. Due to publishing restrictions, the Google Play version cannot access the SD card directly. You need to copy the dictionary files from the SD card to the app's internal folder.  
+2. On the **Home** page of the DictTango app, tap **Dictionary List**.  
+3. In the **Dictionary List** page, tap the options menu icon in the top-right corner, then select **Copy from SD Card**.  
+4. In the system file browser that pops up, select the dictionary files and related files (e.g., mdd, css, js) you want to add, then tap the "Select" button.  
+5. In the app's internal folder browser that appears, choose the destination folder within the app, then tap **Copy to Here**.  
+6. If the copied files include .mdx or .dc files, the corresponding dictionaries will automatically be added to the dictionary list.  
+
+---
 
 ## **Automatically Scan and Add Local Dictionaries**  
 1. On the DictTango homepage, click **Dictionary List**.  
