@@ -1,1 +1,29 @@
 Welcome to the DictTango-Android wiki!
+
+
+## English Wiki
+
+## Dictionaries
+
+1.  [Add Dictionaries](https://github.com/Jimex/DictTango-Android/wiki/Add-dictionaries)  
+2.  [Union Lookup Mode and Reading Mode](https://github.com/Jimex/DictTango-Android/wiki/Union-Lookup-Mode-and-Reading-Mode)
+3.  [Adding TTS to to the dictionary content without repacking MDX file](https://github.com/Jimex/DictTango-Android/wiki/Adding-TTS-to-to-the-dictionary-content-without-repacking-MDX-file)
+
+## AI
+
+1.  [Loading Local Large Language Model in DictTango](https://github.com/Jimex/DictTango-Android/wiki/Loading-Local-Large-Language-Model-in-DictTango)
+2.  [Add AI dictionary from AI prompt](https://github.com/Jimex/DictTango-Android/wiki/Add-AI-dictionary-from-AI-prompt)
+
+
+## 中文 Wiki
+
+## 词典
+
+1.  [添加词典](https://github.com/Jimex/DictTango-Android/wiki/%E6%B7%BB%E5%8A%A0%E8%AF%8D%E5%85%B8)  
+2.  [联合查询模式和阅读模式](https://github.com/Jimex/DictTango-Android/wiki/%E8%81%94%E5%90%88%E6%9F%A5%E8%AF%A2%E6%A8%A1%E5%BC%8F%E5%92%8C%E9%98%85%E8%AF%BB%E6%A8%A1%E5%BC%8F)
+3.  [为词典内容添加TTS发音](https://github.com/Jimex/DictTango-Android/wiki/%E4%B8%BA%E8%AF%8D%E5%85%B8%E5%86%85%E5%AE%B9%E6%B7%BB%E5%8A%A0TTS%E5%8F%91%E9%9F%B3)
+
+## AI
+
+1.  [加载本地大语言模型](https://github.com/Jimex/DictTango-Android/wiki/%E5%8A%A0%E8%BD%BD%E6%9C%AC%E5%9C%B0%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B)
+2.  [利用荀子本地大模型进行断句和加标点](https://github.com/Jimex/DictTango-Android/wiki/%E5%88%A9%E7%94%A8%E8%8D%80%E5%AD%90%E6%9C%AC%E5%9C%B0%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%BF%9B%E8%A1%8C%E6%96%AD%E5%8F%A5%E5%92%8C%E5%8A%A0%E6%A0%87%E7%82%B9)
