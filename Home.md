@@ -13,7 +13,7 @@ Welcome to the DictTango-Android wiki!
 
 1.  [Loading Local Large Language Model in DictTango](https://github.com/Jimex/DictTango-Android/wiki/Loading-Local-Large-Language-Model-in-DictTango)
 2.  [Add AI dictionary from AI prompt](https://github.com/Jimex/DictTango-Android/wiki/Add-AI-dictionary-from-AI-prompt)
-
+3.  [AI Word Lookup](https://github.com/Jimex/DictTango-Android/wiki/AI-Word-Lookup)
 
 ## 中文 Wiki
 
@@ -27,3 +27,4 @@ Welcome to the DictTango-Android wiki!
 
 1.  [加载本地大语言模型](https://github.com/Jimex/DictTango-Android/wiki/%E5%8A%A0%E8%BD%BD%E6%9C%AC%E5%9C%B0%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B)
 2.  [利用荀子本地大模型进行断句和加标点](https://github.com/Jimex/DictTango-Android/wiki/%E5%88%A9%E7%94%A8%E8%8D%80%E5%AD%90%E6%9C%AC%E5%9C%B0%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%BF%9B%E8%A1%8C%E6%96%AD%E5%8F%A5%E5%92%8C%E5%8A%A0%E6%A0%87%E7%82%B9)
+3. [AI上下文查词](https://github.com/Jimex/DictTango-Android/wiki/AI%E4%B8%8A%E4%B8%8B%E6%96%87%E6%9F%A5%E8%AF%8D)
