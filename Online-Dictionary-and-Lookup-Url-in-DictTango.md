@@ -4,9 +4,6 @@
 - **URL**: [https://www.merriam-webster.com/](https://www.merriam-webster.com)
 - **Direct Word Lookup**:  
   `https://www.merriam-webster.com/dictionary/#KEYWORD#`  
-  *(Replace `yourword` with the word you want to look up)*  
-  **Example**:  
-  [https://www.merriam-webster.com/dictionary/eloquent](https://www.merriam-webster.com/dictionary/eloquent)
 
 ---
 
