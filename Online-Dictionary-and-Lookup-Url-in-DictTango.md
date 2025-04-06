@@ -82,8 +82,10 @@
 
 ### 12. **Wiktionary (by Wikimedia)**
 - **URL**: [https://en.wiktionary.org](https://en.wiktionary.org)
-- **Direct Word Lookup**:  
+- **Direct Word Lookup (Desktop)**:  
   `https://en.wiktionary.org/wiki/#KEYWORD#`  
+- **Direct Word Lookup (Mobile)**:  
+  `https://en.m.wiktionary.org/wiki/#KEYWORD#`
 
 
 
