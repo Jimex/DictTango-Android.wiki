@@ -3,12 +3,17 @@ Welcome to the DictTango-Android wiki!
 
 ## English Wiki
 
+## Feature
+1.  [Tap Anywhere](https://github.com/Jimex/DictTango-Android/wiki/Tap-Anywhere)
+
 ## Dictionaries
 
 1.  [Add Dictionaries](https://github.com/Jimex/DictTango-Android/wiki/Add-dictionaries)  
 2.  [Union Lookup Mode and Reading Mode](https://github.com/Jimex/DictTango-Android/wiki/Union-Lookup-Mode-and-Reading-Mode)
 3.  [Adding TTS to to the dictionary content without repacking MDX file](https://github.com/Jimex/DictTango-Android/wiki/Adding-TTS-to-to-the-dictionary-content-without-repacking-MDX-file)
 4.  [Online Dictionaires](https://github.com/Jimex/DictTango-Android/wiki/Online-Dictionary-and-Lookup-Url-in-DictTango)
+
+
 ## AI
 
 1.  [Loading Local Large Language Model in DictTango](https://github.com/Jimex/DictTango-Android/wiki/Loading-Local-Large-Language-Model-in-DictTango)
