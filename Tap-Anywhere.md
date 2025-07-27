@@ -8,7 +8,7 @@ Once **Tap Anywhere** is enabled, a bottom sheet will appear after selecting tex
 
 3. Tap the app icon on the left side of the bottom sheet to open the full entry in the main lookup window.
 
-4. Tap the AI Lookup icon on the right side of the bottom sheet to perform an AI-powered word lookup.
+4. Tap the AI Lookup icon on the right side of the bottom sheet to perform an [AI Word Lookup](https://github.com/Jimex/DictTango-Android/wiki/AI-Word-Lookup). 
 
 <img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/920a120c-884b-4611-a5f4-da0d32f14c02" />
 ---
