@@ -29,7 +29,7 @@ Welcome to the DictTango-Android wiki!
 2.  [联合查询模式和阅读模式](https://github.com/Jimex/DictTango-Android/wiki/%E8%81%94%E5%90%88%E6%9F%A5%E8%AF%A2%E6%A8%A1%E5%BC%8F%E5%92%8C%E9%98%85%E8%AF%BB%E6%A8%A1%E5%BC%8F)
 3.  [为词典内容添加TTS发音](https://github.com/Jimex/DictTango-Android/wiki/%E4%B8%BA%E8%AF%8D%E5%85%B8%E5%86%85%E5%AE%B9%E6%B7%BB%E5%8A%A0TTS%E5%8F%91%E9%9F%B3)
 4. [搜索文本替换：简化特殊字符输入](https://github.com/Jimex/DictTango-Android/wiki/%E6%90%9C%E7%B4%A2%E6%96%87%E6%9C%AC%E6%9B%BF%E6%8D%A2%EF%BC%9A%E7%AE%80%E5%8C%96%E7%89%B9%E6%AE%8A%E5%AD%97%E7%AC%A6%E8%BE%93%E5%85%A5)
-5. [拼写检查] (https://github.com/Jimex/DictTango-Android/wiki/%E6%8B%BC%E5%86%99%E6%A3%80%E6%9F%A5)
+5. [拼写检查](https://github.com/Jimex/DictTango-Android/wiki/%E6%8B%BC%E5%86%99%E6%A3%80%E6%9F%A5)
 ## AI
 
 1.  [加载本地大语言模型](https://github.com/Jimex/DictTango-Android/wiki/%E5%8A%A0%E8%BD%BD%E6%9C%AC%E5%9C%B0%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B)
