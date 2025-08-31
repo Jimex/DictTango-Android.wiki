@@ -1,8 +1,3 @@
-
----
-
-# Spellcheck
-
 DictTango now supports **spellchecking** powered by [[SymSpell](https://github.com/wolfgarbe/SymSpell)](https://github.com/wolfgarbe/SymSpell). This helps users catch typos and improve word lookup accuracy.
 
 ---
