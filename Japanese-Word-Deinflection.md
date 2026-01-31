@@ -26,6 +26,6 @@ Settings → Spelling & Language → Sudachi Dictionary Directory
 
 ### Enable The Deinflection Feature
 
-  Tap **Restore Japanese words to original form** and select the folder that contains the dictionary files.
+  Tap **Restore Japanese words to original form** to enable the feature
 
 
