@@ -1,4 +1,4 @@
-DictTango now supports **Japanese Word Deinflection**. When a word cannot be found in the dictionary, DictTango try restoring it to its original form and search again
+DictTango (2.3.6.0) now supports **Japanese Word Deinflection**. When a word cannot be found in the dictionary, DictTango try restoring it to its original form and search again
 
 ---
 
