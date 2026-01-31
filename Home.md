@@ -15,6 +15,8 @@ Welcome to the DictTango-Android wiki!
 5.  [Search Text Replacement: Simplifying Character Input](https://github.com/Jimex/DictTango-Android/wiki/Search-Text-Replacement:-Simplifying-Character-Input)
 6.  [Spellcheck](https://github.com/Jimex/DictTango-Android/wiki/Spellcheck)
 7.  [Dictionary Content Cut Off in Dark Mode — How to Fix It](https://github.com/Jimex/DictTango-Android/wiki/Dictionary-Content-Cut-Off-in-Dark-Mode-%E2%80%94-How-to-Fix-It)
+8. [Japanese Word Deinflection]https://github.com/Jimex/DictTango-Android/wiki/Japanese-Word-Deinflection
+
 ## AI
 
 1.  [Loading Local Large Language Model in DictTango](https://github.com/Jimex/DictTango-Android/wiki/Loading-Local-Large-Language-Model-in-DictTango)
