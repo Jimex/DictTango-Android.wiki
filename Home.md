@@ -33,6 +33,7 @@ Welcome to the DictTango-Android wiki!
 4. [搜索文本替换：简化特殊字符输入](https://github.com/Jimex/DictTango-Android/wiki/%E6%90%9C%E7%B4%A2%E6%96%87%E6%9C%AC%E6%9B%BF%E6%8D%A2%EF%BC%9A%E7%AE%80%E5%8C%96%E7%89%B9%E6%AE%8A%E5%AD%97%E7%AC%A6%E8%BE%93%E5%85%A5)
 5. [拼写检查](https://github.com/Jimex/DictTango-Android/wiki/%E6%8B%BC%E5%86%99%E6%A3%80%E6%9F%A5)
 6. [修复暗黑模式下词典内容被截断的问题](https://github.com/Jimex/DictTango-Android/wiki/%E4%BF%AE%E5%A4%8D%E6%9A%97%E9%BB%91%E6%A8%A1%E5%BC%8F%E4%B8%8B%E8%AF%8D%E5%85%B8%E5%86%85%E5%AE%B9%E8%A2%AB%E6%88%AA%E6%96%AD%E7%9A%84%E9%97%AE%E9%A2%98)
+7. [还原日语单词原形]https://github.com/Jimex/DictTango-Android/wiki/%E6%97%A5%E8%AF%AD%E8%AF%8D%E5%BD%A2%E8%BF%98%E5%8E%9F
 ## AI
 
 1.  [加载本地大语言模型](https://github.com/Jimex/DictTango-Android/wiki/%E5%8A%A0%E8%BD%BD%E6%9C%AC%E5%9C%B0%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B)
