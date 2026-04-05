@@ -1,13 +1,7 @@
-# 📚 DictTango Wiki
+# 📚 DictTango Wiki 
 
-## 🌐 Language
+# [点击这里查看中文文档](DictTango-中文文档)
 
-* [English](Home)
-* [中文文档](DictTango-中文文档)
-
----
-
-# 🌐 English Wiki
 
 ## 🚀 Features
 
