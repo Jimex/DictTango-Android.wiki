@@ -19,6 +19,9 @@
 ### 点译
 [自定义点译](自定义点译及禁止词典内容点译)
 
+### 其它功能
+[Tap Anywhere 实现手机系统的即选即译](Tap Anywhere 实现手机系统的即选即译)
+
 ### AI
 * [添加AI-Prompt为在线词典](添加AI-Prompt为在线词典)
 * [加载本地模型](%E5%8A%A0%E8%BD%BD%E6%9C%AC%E5%9C%B0%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B)
