@@ -1,4 +1,4 @@
-## English (Home) | 中文版
+## [English](Home) | 中文版
 
 ### 📖 词典
 
