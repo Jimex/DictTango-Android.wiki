@@ -3,7 +3,7 @@
 ## 🌐 Language
 
 * [English](Home)
-* [中文文档](DictTango-中文Wiki)
+* [中文文档](DictTango-中文文档)
 
 ---
 
