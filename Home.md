@@ -24,7 +24,7 @@
 ### 🔍 Lookup & Reading
 
 * [Union Lookup Mode & Reading Mode](Union-Lookup-Mode-and-Reading-Mode)
-* [Search Text Replacement: Simplifying Character Input](Search-Text-Replacement:-Simplifying-Character-Input)
+* [Search Text Replacement: Simplifying Character Input](Search-Text-Replacement%3A-Simplifying-Character-Input)
 * [Spellcheck](Spellcheck)
 
 ### 🔊 Enhancements
