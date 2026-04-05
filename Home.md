@@ -7,37 +7,39 @@
 
 ---
 
-## 🚀 Getting Started
+# 🌐 English Wiki
 
-* [Introduction](Introduction)
-* [Installation](Installation)
-
----
-
-## 🌟 Features
+## 🚀 Features
 
 * [Tap Anywhere](Tap-Anywhere)
-
 ---
 
 ## 📖 Dictionaries
 
-### Setup
+### 📥 Setup & Management
 
 * [Add Dictionaries](Add-dictionaries)
-* [Online Dictionaries](Online-Dictionary-and-Lookup-Url-in-DictTango)
+* [Online Dictionaries & Lookup URL](Online-Dictionary-and-Lookup-Url-in-DictTango)
 
-### Usage
+### 🔍 Lookup & Reading
 
-* [Union Lookup Mode](Union-Lookup-Mode-and-Reading-Mode)
-* [Search Text Replacement](Search-Text-Replacement:-Simplifying-Character-Input)
+* [Union Lookup Mode & Reading Mode](Union-Lookup-Mode-and-Reading-Mode)
+* [Search Text Replacement: Simplifying Character Input](Search-Text-Replacement:-Simplifying-Character-Input)
 * [Spellcheck](Spellcheck)
 
-### Enhancements
+### 🔊 Enhancements
 
-* [Add TTS](Adding-TTS-to-to-the-dictionary-content-without-repacking-MDX-file)
-* [Japanese Deinflection](Japanese-Word-Deinflection)
+* [Add TTS Without Repacking MDX](Adding-TTS-to-to-the-dictionary-content-without-repacking-MDX-file)
+* [Japanese Word Deinflection](Japanese-Word-Deinflection)
 
-### Troubleshooting
+### 🛠 Troubleshooting
 
-* [Dark Mode Fix](Dictionary-Content-Cut-Off-in-Dark-Mode-%E2%80%94-How-to-Fix-It)
+* [Fix Dictionary Content Cut Off in Dark Mode](Dictionary-Content-Cut-Off-in-Dark-Mode-%E2%80%94-How-to-Fix-It)
+
+---
+
+## 🤖 AI Features
+
+* [Load Local Large Language Model](Loading-Local-Large-Language-Model-in-DictTango)
+* [Add AI Dictionary from Prompt](Add-AI-dictionary-from-AI-prompt)
+* [AI Word Lookup](AI-Word-Lookup)
