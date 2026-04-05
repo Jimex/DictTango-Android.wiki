@@ -20,7 +20,7 @@
 [自定义点译](自定义点译及禁止词典内容点译)
 
 ### 其它功能
-[Tap Anywhere 实现手机系统的即选即译](Tap Anywhere 实现手机系统的即选即译)
+[Tap Anywhere 实现手机系统的即选即译](Tap-Anywhere-实现手机系统的即选即译)
 
 ### AI
 * [添加AI-Prompt为在线词典](添加AI-Prompt为在线词典)
