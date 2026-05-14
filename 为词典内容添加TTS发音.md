@@ -8,7 +8,7 @@ DictTango提供了几个内置javascript函数，可以让用户在不重新打�
 2. 在词典管理里，编辑相关的词典，然后添加相关函数及其参数到词典的内联脚本就可以了
 
 ## 根据网页元素的名字量添加TTS发音
-**函数名** ：__addTTS_ByCssClass(elementName, locale)
+**函数名** ：__addTTS_ByName(elementName, locale)
 
 **参数->elementName**：网页元素的名字
 
