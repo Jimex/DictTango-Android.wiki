@@ -14,7 +14,7 @@ AI Prompt需要AI 服务支持才能工作，在添加AI Pormpt之前，如果�
 
 ### 自己构建本地AI服务
 如果有独立显卡的，可以按以下步骤构建本地AI服务器并提供API给DictTangoy调用
-1. 下载相关语言模式gguf文件，例如 [Qwen3.5-9B] (https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/blob/main/Qwen3.5-9B-Q4_K_M.gguf), 8G显存应该可以轻松跑起
+1. 下载相关语言模式gguf文件，例如 [Qwen3.5-9B](https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/blob/main/Qwen3.5-9B-Q4_K_M.gguf), 8G显存应该可以轻松跑起
 2. 下载llama.cpp [下载地址](https://github.com/ggml-org/llama.cpp/releases)， 请注意这里有分CPU和GPU的版本，如果是NVdia的显示卡，一般下载Windows x64 (CUDA 12)或者Windows x64 (CUDA 13)的版本，CUDA的版本可以在NVdia的Windows应用中检查
 3. 解压缩下载好的llama.cpp程序包，然后运行llama.cpp加载大语言模型
 ```batch
