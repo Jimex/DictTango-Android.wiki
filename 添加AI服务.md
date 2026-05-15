@@ -12,6 +12,9 @@ AI Prompt需要AI 服务支持才能工作，在添加AI Pormpt之前，如果�
 - **大语言模型文件:** [本地大语言模型] 本地大语言模型的GGUF文件
 <img width="346" height="461" alt="image" src="https://github.com/user-attachments/assets/7d21a9b5-ec62-4aa6-b6b9-2758b58fa022" />
 
+
+***
+
 ### 自己构建本地AI服务
 如果有独立显卡的，可以按以下步骤构建本地AI服务器并提供API给DictTango调用
 1. 下载相关语言模式gguf文件，例如 [Qwen3.5-9B](https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/blob/main/Qwen3.5-9B-Q4_K_M.gguf), 8G显存应该可以轻松跑起
