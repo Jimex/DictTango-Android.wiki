@@ -10,6 +10,7 @@ AI Prompt需要AI 服务支持才能工作，在添加AI Pormpt之前，如果�
 - **模型:** [非本地大语言模型] 调用的AI模型，一般可向AI服务提供商查询
 - **接口网址:** [非本地大语言模型] AI API接口的网址，如果是Open AI兼容的网址，不用包括"/chat/completions"的部分
 - **大语言模型文件:** [本地大语言模型] 本地大语言模型的GGUF文件
+4. 添加完AI服务后，就可以[添加AI Prompt](https://github.com/Jimex/DictTango-Android/wiki/%E6%B7%BB%E5%8A%A0AI-Prompt)
 <img width="346" height="461" alt="image" src="https://github.com/user-attachments/assets/7d21a9b5-ec62-4aa6-b6b9-2758b58fa022" />
 
 
@@ -37,5 +38,5 @@ pause
 4. 运行大语言模型后，就可以在DictTango中添加AI服务
 <img width="348" height="463" alt="image" src="https://github.com/user-attachments/assets/ae0f16c1-ff0f-41cb-9998-91549e52e67a" />
 
-添加完AI服务后，就可以[添加AI Prompt](https://github.com/Jimex/DictTango-Android/wiki/%E6%B7%BB%E5%8A%A0AI-Prompt)
+
 
