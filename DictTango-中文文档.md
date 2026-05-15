@@ -23,6 +23,7 @@
 [Tap Anywhere 实现手机系统的即选即译](Tap-Anywhere-实现手机系统的即选即译)
 
 ### AI
+* [AI配置->添加AI服务](%E6%B7%BB%E5%8A%A0AI%E6%9C%8D%E5%8A%A1)
 * [添加AI-Prompt为在线词典](添加AI-Prompt为在线词典)
 * [加载本地模型](%E5%8A%A0%E8%BD%BD%E6%9C%AC%E5%9C%B0%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B)
 * [AI上下文查词](AI%E4%B8%8A%E4%B8%8B%E6%96%87%E6%9F%A5%E8%AF%8D)
