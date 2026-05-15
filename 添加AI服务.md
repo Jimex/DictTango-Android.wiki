@@ -37,5 +37,5 @@ pause
 4. 运行大语言模型后，就可以在DictTango中添加AI服务
 <img width="348" height="463" alt="image" src="https://github.com/user-attachments/assets/ae0f16c1-ff0f-41cb-9998-91549e52e67a" />
 
-添加完AI服务后，就可以添加AI Prompt
+添加完AI服务后，就可以[添加AI Prompt](https://github.com/Jimex/DictTango-Android/wiki/%E6%B7%BB%E5%8A%A0AI-Prompt)
 
