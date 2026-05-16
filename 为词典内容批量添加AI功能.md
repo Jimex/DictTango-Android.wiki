@@ -117,7 +117,7 @@ __addAI_BySelector("span[data-lang='cn']", 'CHINESE_WORD_DEF','_blank', '1em');
 ***
 ## 使用示例，用AI Prompt实现词典内容的英译中
 
-#### 1. 添加以下AI Prompt, {INPUT_CONTENT}是必需的占位符
+#### 1. 添加以下AI Prompt并命名为EN_TO_CN, {INPUT_CONTENT}是必需的占位符
 
 > 你是一位专业的中英双语翻译专家，请将我提供的英文内容准确翻译成自然、流畅、符合中文> 表达习惯的中文。
 > 
